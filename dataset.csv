@@ -1,0 +1,57 @@
+sentence,label
+We collect your data with your consent,consent
+Your personal data is processed only after obtaining consent,consent
+We require your permission before collecting personal information,consent
+By using this service you agree to data collection,consent
+We obtain consent before processing your data,consent
+Users must provide consent for data usage,consent
+
+You may withdraw your consent at any time,withdrawal
+Users can unsubscribe from communications anytime,withdrawal
+You can opt out of data processing,withdrawal
+Users may revoke their consent whenever they choose,withdrawal
+You can stop receiving emails at any time,withdrawal
+You may cancel your subscription whenever you want,withdrawal
+
+You can delete your personal data,erasure
+Users may request removal of personal information,erasure
+You have the right to erase your data,erasure
+We will delete your data upon request,erasure
+Users can ask us to remove their stored data,erasure
+Personal information can be erased if requested,erasure
+
+You can access your personal data,access
+Users may request access to their information,access
+You have the right to view your stored data,access
+We provide access to personal data upon request,access
+Users can review their personal information,access
+You may obtain a copy of your data,access
+
+We retain your data for as long as necessary,retention
+Your information is stored only for a limited period,retention
+We do not keep data longer than required,retention
+Data is retained based on legal requirements,retention
+We store your information for a defined period,retention
+Personal data is deleted after a certain time,retention
+
+We use encryption to protect your data,security
+Your data is secured using technical measures,security
+We implement security safeguards to protect information,security
+Personal data is protected against unauthorized access,security
+We apply security controls to ensure data safety,security
+We use appropriate measures to safeguard your data,security
+
+Your data may be transferred outside Sri Lanka,transfer
+We may share your information with third-party partners,transfer
+Data may be processed in other countries,transfer
+We transfer data to external service providers,transfer
+Personal data may be stored on servers abroad,transfer
+Information may be shared internationally,transfer
+
+Users may revoke their consent at any time,withdrawal
+Consent can be withdrawn at any time,withdrawal
+You may withdraw your consent whenever you choose,withdrawal
+
+Data may be processed in other countries,transfer
+Information may be transferred internationally,transfer
+Data may be stored outside Sri Lanka,transfer
